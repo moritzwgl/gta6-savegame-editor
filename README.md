@@ -71,18 +71,6 @@ If you use **Mode B**, the key importer expects a standard JSON object containin
 
 ---
 
-## Hosting on GitHub Pages
-
-1. Push this repository to GitHub (`.gitignore` already excludes `savegame/`, `.gtavi-keys.json`, `uploads/`, `backups/`, and `*.bak`).
-2. In your GitHub repository, open **Settings -> Pages**.
-3. Under **Build and deployment**, choose:
-   - **Source**: `Deploy from a branch`
-   - **Branch**: `main`
-   - **Folder**: `/docs`
-4. Click **Save**. GitHub Pages serves [`docs/`](./docs) directly without any build step.
-
----
-
 ## Option 2: Local Node.js Server & CLI (Optional)
 
 Requires **Node.js >= 20** (no third-party `npm` dependencies).
