@@ -1,0 +1,11 @@
+.gtavi-keys.json
+savegame/
+backups/
+uploads/
+node_modules/
+*.bak
+*.jsav.json
+*.log
+.DS_Store
+Thumbs.db
+test/

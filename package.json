@@ -1,0 +1,18 @@
+{
+  "name": "gtavi-savegame-editor",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% client-side GTA VI Story Savegame Editor (GitHub Pages + Node CLI)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "gtavi-save": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
