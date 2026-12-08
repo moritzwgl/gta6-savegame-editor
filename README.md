@@ -1,6 +1,6 @@
 # GTA VI Savegame Editor
 
-An unofficial, non-commercial, zero-dependency **Single-Player Story Savegame Editor** that runs **100% locally in your browser** (ready for static hosting via GitHub Pages from `/docs`) as well as locally via Node.js.
+An unofficial, non-commercial, zero-dependency **Single-Player Story Savegame Editor** that runs **100% locally in your browser** (hosted via GitHub Pages from [`docs/`](./docs)) as well as locally via Node.js.
 
 > **Disclaimer & Legal Notice**
 >
@@ -47,6 +47,10 @@ Everything runs locally in memory inside your browser — no backend or account 
 3. Edit the desired player values.
 4. Click **Save & Download ZIP** (recommended: re-encrypts, signs, and downloads a ZIP containing updated `0`, `1`, and `manifest`), or export raw **File 0** / **jsav.json**.
 5. Always keep a backup of your original save folder before replacing files on your system.
+
+#### GitHub Pages Deployment
+
+Pushing to `main` triggers [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml), which automatically bundles and minifies `docs/app.js` (including `docs/lib/*`) and `docs/styles.css` into a deployment artifact while keeping [`docs/`](./docs) unminified and zero-dependency in the repository. In your GitHub repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
 
 ---
 
